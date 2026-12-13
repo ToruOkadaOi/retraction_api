@@ -67,6 +67,8 @@ https://retraction-watch-mcp.onrender.com/mcp
 ## What it does
 
 - Look up papers and notices by DOI or PubMed ID, or screen up to 200 identifiers at once.
+- Upload a BibTeX or RIS bibliography and download a report with results for each reference.
+- See records added, updated, or removed since the preceding dataset snapshot.
 - Search titles, authors, institutions, investigation notes, and recorded misconduct reasons.
 - Filter articles by journal, publisher, notice type, country, subject, and year.
 - Find PubPeer links and build author or institution summaries.
@@ -182,6 +184,7 @@ The API image includes a validated database built from the CSV. Rebuild the imag
 | `GET /lookup/pubmed/{pubmed_id}` | One matching record by PubMed ID, using the lowest record ID |
 | `GET /lookup/notices` | All matching notices for one `doi` or `pubmed_id`, oldest first, undated last |
 | `POST /lookup/batch` | Screen up to 200 combined DOIs and PubMed IDs |
+| `POST /bibliography/check?file_format=bibtex` | Check a UTF-8 BibTeX or RIS file sent as the raw request body |
 | `GET /lookup/pubpeer` | Find a PubPeer publication or search link |
 | `GET /search?q=...` | Full-text search |
 | `GET /search/author` · `GET /search/dossier` | Author and institution summaries |
@@ -189,9 +192,18 @@ The API image includes a validated database built from the CSV. Rebuild the imag
 | `GET /stats/summary` · `GET /stats/top-journals` · `GET /stats/top-reasons` · `GET /stats/top-countries` | Database statistics |
 | `GET /stats/journal/{journal}` · `GET /stats/latency` · `GET /stats/clusters` | Journal profiles, timelines, and historical comparisons |
 | `GET /dataset` | Source snapshot and import details |
+| `GET /dataset/changes` | Compare the served snapshot with its predecessor |
 | `GET /health` · `GET /ready` | Connectivity and dataset readiness |
 
 Paginated endpoints accept `skip` and `limit`, with at most 100 records per page. Each screening response includes `source_sha256` when import metadata is available. Compare hashes before merging results across batches or with the graph. Records have structured `identifier_matches` and retain the existing `matched_by` text. Batch results contain `records`, `counts_by_nature`, and `not_found_count`; `retracted_count` counts only retraction notices.
+
+### Bibliography reports
+
+Open `/bibliography` in your browser to check a file and download the JSON report. API clients can post the file directly using `Content-Type: text/plain` with `file_format=bibtex` or `file_format=ris`. Uploads are limited to 1 MiB and 1,000 references. The report preserves reference order and shows whether each reference matched a notice, had no match, or had no usable DOI or PubMed ID.
+
+### Dataset change feed
+
+`GET /dataset/changes` returns the previous and current source hashes, counts for all three change types, and a page of records ordered by Record ID. Filter with `kind=added`, `kind=updated`, or `kind=removed`. Updates include changed CSV column names and before/after summaries. The feed covers the latest comparison and returns HTTP 503 when no comparison matches the served snapshot. A removed row means the source dropped that record.
 
 ## Development
 

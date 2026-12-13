@@ -7,7 +7,7 @@ RUN pip install --no-cache-dir --require-hashes -r requirements.lock
 
 COPY app ./app
 COPY scripts ./scripts
-COPY retraction_watch.csv ./
+COPY retraction_watch.csv dataset_changes.json ./
 
 RUN mkdir -p data && \
     CSV_PATH=retraction_watch.csv \

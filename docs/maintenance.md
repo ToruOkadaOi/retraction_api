@@ -72,6 +72,14 @@ uv pip compile pyproject.toml --extra dev --universal --python-version 3.10 --ge
 
 `Sync Retraction Data` runs on its daily schedule or manual dispatch. It runs lint and tests, downloads the source CSV, validates its structure, and ingests it into a temporary database before committing the CSV. Validation or ingestion failures stop publication. Sync runs for the same branch are serialized. The sync performs its own checks because commits made with GitHub's workflow token do not trigger a separate push workflow.
 
+When the CSV changes, the sync workflow commits `dataset_changes.json` alongside it. The API only serves a comparison when the current hash in that file matches the database. For a manually managed snapshot, generate its comparison before building the image:
+
+```bash
+python -m scripts.build_dataset_diff previous.csv retraction_watch.csv dataset_changes.json
+```
+
+Set `DATASET_DIFF_PATH` to serve a comparison from a different path in a local installation.
+
 ## Configuration
 
 Environment variables are loaded from `.env`:
