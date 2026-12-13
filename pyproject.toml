@@ -12,6 +12,7 @@ dependencies = [
     "pydantic-settings>=2.0.0",
     "httpx>=0.26.0",
     "mcp>=1.27,<2",
+    "bibtexparser>=1.4.4,<2",
 ]
 
 [project.scripts]

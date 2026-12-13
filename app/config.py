@@ -6,6 +6,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 class Settings(BaseSettings):
     database_url: str = "sqlite:///./data/retraction_watch.db"
     csv_path: Path = Path("retraction_watch.csv")
+    dataset_diff_path: Path = Path("dataset_changes.json")
     debug: bool = False
     api_title: str = "Retraction Watch API"
     api_version: str = "0.2.1"

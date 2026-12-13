@@ -1,0 +1,160 @@
+{
+  "previous_sha256": "8d9ea39e0856c06cc1921210219b5366e2b7b8aafb677bac2314427461b9d915",
+  "source_sha256": "3d67061fa9e11cc378e57bc338bfe53088c1d314b027b76fb3ec2c4d33bf1061",
+  "changes": [
+    {
+      "record_id": 74847,
+      "kind": "added",
+      "changed_fields": [],
+      "before": null,
+      "after": {
+        "title": "Exogenous melatonin alleviates neuropathic pain-induced affective disorders by suppressing NF-κB/ NLRP3 pathway and apoptosis",
+        "retraction_nature": "Retraction",
+        "original_paper_doi": "10.1038/S41598-023-28418-1",
+        "original_paper_pubmed_id": "36747075",
+        "retraction_doi": "10.1038/s41598-026-65407-6",
+        "retraction_pubmed_id": "42575950"
+      }
+    },
+    {
+      "record_id": 74859,
+      "kind": "added",
+      "changed_fields": [],
+      "before": null,
+      "after": {
+        "title": "Synthesis, antimicrobial, anti-inflammatory, antioxidant and cytotoxicity of new pyrimidine and pyrimidopyrimidine derivatives",
+        "retraction_nature": "Retraction",
+        "original_paper_doi": "10.1038/S41598-025-92066-W",
+        "original_paper_pubmed_id": "40102434",
+        "retraction_doi": "10.1038/s41598-026-65328-4",
+        "retraction_pubmed_id": "42552338"
+      }
+    },
+    {
+      "record_id": 74896,
+      "kind": "added",
+      "changed_fields": [],
+      "before": null,
+      "after": {
+        "title": "Prediction of uniaxial compressive strength of limestone from ball mill grinding characteristics using supervised machine learning techniques",
+        "retraction_nature": "Retraction",
+        "original_paper_doi": "10.1038/S41598-025-09063-2",
+        "original_paper_pubmed_id": "40759664",
+        "retraction_doi": "10.1038/s41598-026-65348-0",
+        "retraction_pubmed_id": "42552327"
+      }
+    },
+    {
+      "record_id": 74900,
+      "kind": "added",
+      "changed_fields": [],
+      "before": null,
+      "after": {
+        "title": "Oral health and diabetes: a systematic review and meta-analysis",
+        "retraction_nature": "Retraction",
+        "original_paper_doi": "10.1016/S2468-2667(26)00045-9",
+        "original_paper_pubmed_id": "41865743",
+        "retraction_doi": "10.1016/S2468-2667(26)00150-7",
+        "retraction_pubmed_id": "42481125"
+      }
+    },
+    {
+      "record_id": 74943,
+      "kind": "added",
+      "changed_fields": [],
+      "before": null,
+      "after": {
+        "title": "Compared to Intravenous Injection of Midazolam, Does Intranasal Dexmedetomidine Provide Adequate Sedation for Dentoalveolar Surgery?",
+        "retraction_nature": "Retraction",
+        "original_paper_doi": "10.1016/J.JOMS.2026.01.017",
+        "original_paper_pubmed_id": "41690674",
+        "retraction_doi": "10.1016/j.joms.2026.05.073",
+        "retraction_pubmed_id": "42386229"
+      }
+    },
+    {
+      "record_id": 74945,
+      "kind": "added",
+      "changed_fields": [],
+      "before": null,
+      "after": {
+        "title": "Disease Severity and Postoperative Complications After Appendectomy",
+        "retraction_nature": "Retraction",
+        "original_paper_doi": "10.1016/j.sempedsurg.2026.151684",
+        "original_paper_pubmed_id": null,
+        "retraction_doi": "10.1016/j.sempedsurg.2026.151684",
+        "retraction_pubmed_id": null
+      }
+    },
+    {
+      "record_id": 74965,
+      "kind": "added",
+      "changed_fields": [],
+      "before": null,
+      "after": {
+        "title": "Dysregulation of ghrelin in diabetes impairs the vascular reparative response to hindlimb ischemia in a mouse model; clinical relevance to peripheral artery disease",
+        "retraction_nature": "Retraction",
+        "original_paper_doi": "10.1038/S41598-020-70391-6",
+        "original_paper_pubmed_id": "32788622",
+        "retraction_doi": "10.1038/s41598-026-59522-7",
+        "retraction_pubmed_id": "42380578"
+      }
+    },
+    {
+      "record_id": 75064,
+      "kind": "added",
+      "changed_fields": [],
+      "before": null,
+      "after": {
+        "title": "MAVS is a sensor of fumarate during antiviral immunity",
+        "retraction_nature": "Retraction",
+        "original_paper_doi": "10.1038/S41564-025-01991-Z",
+        "original_paper_pubmed_id": "40269181",
+        "retraction_doi": "10.1038/s41564-026-02340-4",
+        "retraction_pubmed_id": "41922841"
+      }
+    },
+    {
+      "record_id": 75087,
+      "kind": "added",
+      "changed_fields": [],
+      "before": null,
+      "after": {
+        "title": "MiR-106b and miR-93 regulate cell progression by suppression of PTEN via PI3K/Akt pathway in breast cancer",
+        "retraction_nature": "Retraction",
+        "original_paper_doi": "10.1038/CDDIS.2017.119",
+        "original_paper_pubmed_id": "28518139",
+        "retraction_doi": "10.1038/s41419-026-08631-2",
+        "retraction_pubmed_id": "41862436"
+      }
+    },
+    {
+      "record_id": 75089,
+      "kind": "added",
+      "changed_fields": [],
+      "before": null,
+      "after": {
+        "title": "A radiological case series of three siblings with osteogenesis imperfecta and shared paternal inheritance",
+        "retraction_nature": "Retraction",
+        "original_paper_doi": "10.1016/j.radcr.2025.06.117",
+        "original_paper_pubmed_id": "41717638",
+        "retraction_doi": "10.1016/j.radcr.2026.02.066",
+        "retraction_pubmed_id": "41908327"
+      }
+    },
+    {
+      "record_id": 75991,
+      "kind": "added",
+      "changed_fields": [],
+      "before": null,
+      "after": {
+        "title": "Dysregulation of ghrelin in diabetes impairs the vascular reparative response to hindlimb ischemia in a mouse model; clinical relevance to peripheral artery disease",
+        "retraction_nature": "Correction",
+        "original_paper_doi": "10.1038/S41598-020-70391-6",
+        "original_paper_pubmed_id": "32788622",
+        "retraction_doi": "10.1038/s41598-020-73064-6",
+        "retraction_pubmed_id": "33051469"
+      }
+    }
+  ]
+}
