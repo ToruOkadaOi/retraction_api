@@ -61,11 +61,17 @@ jobs:
             echo "changed=false" >> "$GITHUB_OUTPUT"
           fi
 
+      - name: Build dataset change feed
+        if: steps.check.outputs.changed == 'true'
+        run: |
+          git show HEAD:retraction_watch.csv > "$RUNNER_TEMP/previous-retractions.csv"
+          python -m scripts.build_dataset_diff "$RUNNER_TEMP/previous-retractions.csv" retraction_watch.csv dataset_changes.json
+
       - name: Commit and push
         if: steps.check.outputs.changed == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add retraction_watch.csv
+          git add retraction_watch.csv dataset_changes.json
           git commit -m "update retraction watch data"
           git push
